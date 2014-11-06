@@ -3,7 +3,9 @@
 Tool for bulk import of users into social platforms.
 
 Project leader: Heri Bender, Nena1, Zürich, Switzerland (heribender@web.de)
+
 Start date: 05.11.2014
+
 Technologies:
   - java 8
   - spring context
