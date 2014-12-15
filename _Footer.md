@@ -1,0 +1,1 @@
+Social Data Importer (c) 2014 by Heri Bender (heribender@web.de)
