@@ -4,11 +4,11 @@ Many aspects for a custom installation may be configured. Configured values are 
 during runtime through the spring environment. The different kinds of configuration have
 following precedence:
 
-    - Command line argument
-	- user.xxx.properties files
-	- system properties
-	- systemEnvironment
-	- xxx.properties files
+  - Command line argument
+  - user.xxx.properties files
+  - system properties
+  - systemEnvironment
+  - xxx.properties files
 	
 If the same property is configured twice, the higher precedence overwrites the lower one.
 If it is configured twice within the same group of precedence (e.g. twice configured in 
@@ -18,11 +18,11 @@ different user.xxx.properties files) the behaviour is undefined.
 
 The syntax follows the standard configuration syntax
 
-  key = value
+    key = value
   
 The value part may contain placeholders in the form 
 
-  ${other.key}
+    ${other.key}
 
 Such placeholders are resolved at runtime by the spring environment automatically by 
 looking up the value of "other.key".
@@ -92,6 +92,7 @@ name 'inputcollector.thing.alternateName':
 ### person.properties
 
 ### persistence.xml
+
 
 
 
